@@ -31,21 +31,21 @@
 		<dc:title id="title">Tarzan of the Apes</dc:title>
 		<meta property="file-as" refines="#title">Tarzan of the Apes</meta>
 		<dc:subject id="subject-1">Tarzan (Fictitious character)--Fiction</dc:subject>
-		<dc:subject id="subject-2">Africa--Fiction</dc:subject>
-		<dc:subject id="subject-3">Fantasy fiction</dc:subject>
-		<dc:subject id="subject-4">Adventure stories</dc:subject>
-		<dc:subject id="subject-5">British--Africa--Fiction</dc:subject>
-		<dc:subject id="subject-6">Wild men--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">Unknown</meta>
+		<dc:subject id="subject-2">Africa--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2007101346</meta>
+		<dc:subject id="subject-3">Fantasy fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh85047114</meta>
+		<dc:subject id="subject-4">Adventure stories</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh85001072</meta>
+		<dc:subject id="subject-5">British--Africa--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2009117598</meta>
+		<dc:subject id="subject-6">Wild men--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">Unknown</meta>
 		<meta property="schema:genre">Adventure</meta>
